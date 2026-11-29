@@ -25,8 +25,8 @@ Two cameras watch three infrared LEDs on each drone. The Python backend in Mocap
 
 | Item | Quantity | Price (INR) | Price (USD) | Link |
 |---|---|---|---|---|
-| Seeed XIAO ESP32-S3 | 2 | ₹2278.00 | $23.98 | [Link](https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/) |
-| GY-521 MPU-6050 IMU | 2 | ₹254.00 | $2.68 | [Link](https://quartzcomponents.com/products/mpu6050-gyroscope-accelerometer-sensor) |
+| Seeed XIAO ESP32-S3 | 4 | ₹2278.00 | $23.98 | [Link](https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/) |
+| GY-521 MPU-6050 IMU | 5 | ₹254.00 | $2.68 | [Link](https://quartzcomponents.com/products/mpu6050-gyroscope-accelerometer-sensor) |
 | AO3400 MOSFET (SOT-23) | 15 | ₹90.00 | $0.96 | [Link](https://quartzcomponents.com/products/ao3400-mosfet-30v-5-8a-a09t-sot-23-c-n-channel-smd-package) |
 | 1N5819 Schottky Diode | 15 | ₹45.00 | $0.48 | [Link](https://quartzcomponents.com/products/1n5819-shottky-barrier-diode) |
 | 100Ω Resistor | 20 | ₹14.00 | $0.14 | [Link](https://quartzcomponents.com/products/100-ohm-1-4-watt-resistor) |

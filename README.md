@@ -10,7 +10,7 @@ First I started with the normal generic drone people build in videos with generi
 Two cameras watch three infrared LEDs on each drone. The Python backend in Mocap/computer_code/api/ finds the LED spots, works out where each drone is and which way it faces, and smooths the result with a Kalman filter. A ground ESP32 runs the position and velocity PIDs and sends stick commands to each drone over ESP-NOW. Each drone runs ESP-FC, so the flight controller handles the motors.
 
 ## 3D Model
-![3D Model](Photos/)
+![3D Model](Photos/3D_Model.png)
 
 
 ## Schematics
@@ -20,7 +20,7 @@ Two cameras watch three infrared LEDs on each drone. The Python backend in Mocap
 ![PCB](Photos/Front.png)
 ### Assembled
 ![Assembled](Photos/Back.png)
-
+![Assembled](Photos/Assembly.png)
 ## BOM
 
 | Item | Quantity | Price (INR) | Price (USD) | Link |

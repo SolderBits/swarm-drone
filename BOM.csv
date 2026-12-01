@@ -1,0 +1,26 @@
+Category,Item,Quantity,Unit Cost INR,Line Cost INR,Supplier Link,Line Cost USD (at 95 INR/USD)
+Microcontroller,Seeed XIAO ESP32-C3 (2 drones + 1 ground controller),3,550,1650.0,https://robogearsin.odoo.com/hi/shop/category/microcontrollers-22,17.37
+Sensors,GY-521 MPU6050 IMU,2,127,254.0,https://quartzcomponents.com/products/mpu6050-gyroscope-accelerometer-sensor,2.67
+Propulsion,"720 coreless motor set - 4 motors + 4 props per set (2 sets = exactly 8 needed, no spares)",2,179,358.0,https://makerbazar.in/products/magnetic-micro-coreless-motor-for-drones-quadcopters-rc-1,3.77
+Power,1S LiPo 400mAh 30C (702030),2,237,474.0,https://quartzcomponents.com/products/3-7v-30c-400mah-lithium-polymer-lipo-battery-yy702030,4.99
+Motor drive,AO3400 MOSFET,10,6,60.0,https://quartzcomponents.com/products/ao3400-mosfet-30v-5-8a-a09t-sot-23-c-n-channel-smd-package,0.63
+Motor drive,1N5819 Schottky diode,10,3,30.0,https://quartzcomponents.com/products/1n5819-shottky-barrier-diode,0.32
+Passives,100 ohm resistor (pack of 10),1,7,7.0,https://quartzcomponents.com/products/100-ohm-1-4-watt-resistor,0.07
+Passives,10k ohm resistor (pack of 10),1,7,7.0,https://quartzcomponents.com/products/10k-ohm-1-4-watt-resistor,0.07
+Passives,100k ohm resistor (pack of 10),1,7,7.0,https://quartzcomponents.com/products/100k-ohm-1-4-watt-resistor,0.07
+Passives,68 ohm resistor (pack of 10),1,7,7.0,https://quartzcomponents.com/products/68-ohm-1-4-watt-resistor-with-5-tolerance-pack-of-10,0.07
+Passives,"100nF ceramic capacitor (pack of 25, Rs 0.50 + 18% GST each)",25,0.59,14.75,https://makerbazar.in/products/ceramic-capacitor,0.16
+Passives,100uF 25V electrolytic capacitor,2,3,6.0,https://quartzcomponents.com/products/100uf-25v-radial-electrolytic-capacitor,0.06
+Power,MX2.0 battery connector pair with wire,2,39,78.0,https://makerbazar.in/products/mx-pair-connector-with-wire-2-0mm-battery-charging-cable,0.82
+Mocap markers,3mm IR LED (wavelength not listed - confirm 850nm vs 940nm),8,5,40.0,https://quartzcomponents.com/products/3mm-ir-transmitter-led,0.42
+Passives,3.3k ohm resistor (pack of 10),1,7,7.0,https://quartzcomponents.com/products/3-3k-ohm-1-4-watt-resistor,0.07
+Power,TP4056 charger module (USB-C),1,18,18.0,https://quartzcomponents.com/products/tp4056-battery-charging-protection-module-type-c,0.19
+Assembly,Male header pins (40-pin strip),2,7,14.0,https://quartzcomponents.com/products/40-pin-break-away-headers-straight-male-headers,0.15
+Assembly,M2 x 6mm socket head bolt + nut set (12 sets),1,199,199.0,https://robu.in/product/easymech-m2-x-6mm-socket-head-cap-allen-bolt-nut/,2.09
+Assembly,Solder wire 45g,1,139,139.0,https://robocraze.com/products/solder-wire-45gm,1.46
+Wiring,"30AWG silicone wire red, 1m",1,16,16.0,https://quartzcomponents.com/products/30awg-silicone-wire-red-1-meter-high-quality-ultra-flexible-wires,0.17
+Wiring,"30AWG silicone wire black, 1m",1,16,16.0,https://quartzcomponents.com/products/30awg-silicone-wire-black-1-meter-high-quality-ultra-flexible-wire,0.17
+PCB,"Bare PCB, 5 boards (user-quoted price; self-soldered)",1,900,900.0,https://robu.in/product/online-pcb-manufacturing-service/,9.47
+Mocap camera,"Waveshare OV9281 1MP mono USB camera (A), 120fps global shutter, no IR filter (2 cameras)",2,3249,6498.0,https://robu.in/product/waveshare-ov9281-1mp-mono-usb-camera-a-supports-120fps-high-frame-rate-recording/,68.4
+Mocap filter,Used floppy disks - visible-light filter film (OLX Kottayam; used disks min 10 pcs at Rs 100),10,100,1000.0,https://www.olx.in/item/computer-accessories-c1515-floppy-disks-used-and-sealed-packets-in-nagampadam-kottayam-iid-1601810280,10.53
+TOTAL,,,,11799.75,,124.21

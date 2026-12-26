@@ -20,7 +20,6 @@ Two cameras watch three infrared LEDs on each drone. The Python backend in Mocap
 ![PCB](Photos/Front.png)
 ### Assembled
 ![Assembled](Photos/Back.png)
-![Assembled](Photos/Assembly.png)
 ## BOM
 
 | Item | Quantity | Price (INR) | Price (USD) | Link |
